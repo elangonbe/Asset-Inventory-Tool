@@ -1,0 +1,7 @@
+IP Address,Device Type,Target Sheet
+10.0.0.1,cisco_ios,Switches
+10.0.0.2,cisco_xe,Routers
+10.0.0.3,cisco_nxos,Switches
+10.0.0.4,cisco_xe,Wireless WLC
+10.0.0.5,aruba_aoscx,Switches
+10.0.0.6,aruba_os,Wireless WLC
